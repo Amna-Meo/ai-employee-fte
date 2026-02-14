@@ -1,8 +1,0 @@
-{
-  "id": "test_task_1",
-  "type": "general",
-  "priority": "normal",
-  "content": "This is a test task to verify dashboard functionality",
-  "created_at": "2026-02-12T18:30:00",
-  "status": "pending"
-}

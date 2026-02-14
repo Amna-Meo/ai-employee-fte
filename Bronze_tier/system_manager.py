@@ -13,6 +13,9 @@ import logging
 from datetime import datetime
 
 # Import dashboard updater
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).parent))
 from dashboard_updater import update_dashboard
 
 # Configure logging
@@ -25,7 +28,7 @@ logging.basicConfig(
 def run_watcher():
     """Run the task watcher in a separate thread"""
     try:
-        import scripts.watcher as watcher_module
+        import Bronze_tier.scripts.watcher as watcher_module
         watcher = watcher_module.TaskWatcher()
         watcher.run()
     except Exception as e:
@@ -34,7 +37,7 @@ def run_watcher():
 def run_processor():
     """Run the task processor in a separate thread"""
     try:
-        import scripts.processor as processor_module
+        import Bronze_tier.scripts.processor as processor_module
         processor = processor_module.TaskProcessor()
         processor.run()
     except Exception as e:
@@ -85,7 +88,7 @@ def run_scheduler():
 def run_single_task(task_file):
     """Process a single task file"""
     try:
-        import scripts.processor as processor_module
+        import Bronze_tier.scripts.processor as processor_module
         processor = processor_module.TaskProcessor()
 
         # Read the task

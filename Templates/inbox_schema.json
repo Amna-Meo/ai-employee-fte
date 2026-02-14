@@ -1,0 +1,11 @@
+{
+    "task_id": "unique_timestamp_id",
+    "source": "gmail | whatsapp | linkedin",
+    "sender": "name@example.com or +123456789",
+    "timestamp": "2026-02-13T13:00:00Z",
+    "priority": "low | medium | high",
+    "subject": "Brief summary of the input",
+    "body": "The full raw text or transcribed content",
+    "attachments": ["list_of_file_paths_if_any"],
+    "status": "raw"
+}
